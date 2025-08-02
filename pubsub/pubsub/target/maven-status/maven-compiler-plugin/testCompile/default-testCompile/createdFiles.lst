@@ -1,0 +1,4 @@
+com\conversational\platform\pubsubcore\ConversationalPlatformPubsubApplicationTests.class
+com\conversational\platform\pubsubcore\PubSubPublisherTest.class
+com\conversational\platform\pubsubcore\PubSubIntegrationTest.class
+com\conversational\platform\pubsubcore\PubSubConsumerTest.class

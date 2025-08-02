@@ -1,0 +1,2 @@
+google-pubsub=com.google.cloud.spring.pubsub.stream.binder.PubSubMessageChannelBinder
+

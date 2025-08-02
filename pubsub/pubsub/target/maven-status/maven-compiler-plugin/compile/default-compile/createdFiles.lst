@@ -1,0 +1,3 @@
+com\conversational\platform\pubsubcore\PubSubConsumer.class
+com\conversational\platform\pubsubcore\PubSubPublisher.class
+com\conversational\platform\pubsubcore\ConversationalPlatformPubsubApplication.class
